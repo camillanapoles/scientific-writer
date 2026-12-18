@@ -1,17 +1,17 @@
 {
-  "name": "claude-scientific-writer",
+  "name": "scientific-writer",
   "metadata": {
     "description": "Skills and setup for scientific writing (papers, grants, posters, clinical reports) using the scientific-writer toolkit.",
     "version": "2.23.0",
-    "homepage": "https://github.com/K-Dense-AI/claude-scientific-writer"
+    "homepage": "https://github.com/camillanapoles/scientific-writer"
   },
   "owner": {
-    "name": "K-Dense Inc.",
-    "email": "contact@k-dense.ai"
+    "name": "cnmfs",
+    "email": "cnmfs.dev@gmail.com"
   },
   "plugins": [
     {
-      "name": "claude-scientific-writer",
+      "name": "scientific-writer",
       "description": "Collection of scientific writer skills",
       "source": "./",
       "strict": false,
