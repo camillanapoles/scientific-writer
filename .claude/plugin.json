@@ -1,15 +1,15 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
-  "name": "claude-scientific-writer",
+  "name": "scientific-writer",
   "version": "2.23.0",
   "description": "Deep research and scientific writing skills: publication-ready papers, literature reviews, grant proposals, posters, slides, and clinical reports backed by verified citations.",
   "author": {
-    "name": "K-Dense Inc.",
-    "email": "contact@k-dense.ai",
-    "url": "https://www.k-dense.ai"
+    "name": "cnmfs",
+    "email": "cnmfs.dev@gmail.com",
+    "url": "cnmfs.me"
   },
-  "homepage": "https://github.com/K-Dense-AI/claude-scientific-writer",
-  "repository": "https://github.com/K-Dense-AI/claude-scientific-writer",
+  "homepage": "https://github.com/camillanapoles/scientific-writer",
+  "repository": "https://github.com/camillanapoles/scientific-writer",
   "license": "MIT",
   "keywords": [
     "scientific-writing",
